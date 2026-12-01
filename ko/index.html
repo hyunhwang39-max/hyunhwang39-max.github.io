@@ -55,7 +55,24 @@ section{grid-template-columns:160px minmax(0,1fr)}
 <h2 id="projects">프로젝트</h2>
 <div>
 <article class="entry project-case">
-<div class="case-label">01 · 공공 데이터 분석 · Python / Tableau</div>
+<div class="case-label">01 · 재무 모델링 · Excel</div>
+<h3>Apple 3대 재무제표 연결 모델 및 FY2031 추정</h3>
+<p class="case-summary">Apple의 FY2024–FY2026 손익계산서, 재무상태표, 현금흐름표를 서로 연결하고, 보조 스케줄과 민감도 분석표를 갖춰 FY2031까지 세 재무제표를 추정했습니다.</p>
+<dl class="case-overview">
+<div><dt>데이터</dt><dd>Apple 공시 연간 재무제표, FY2024–FY2026 (단위: 백만 달러)</dd></div>
+<div><dt>도구</dt><dd>Excel · 재무제표 간 수식 연결, 롤포워드 스케줄(유형자산, 무형자산, 차입금, 주식 수), 민감도 분석표</dd></div>
+<div><dt>검증</dt><dd>실적·추정 <strong>8개 연도 모두</strong> 재무상태표 차변과 대변이 일치하고, 실적 연도에는 현금흐름표의 기말 현금이 재무상태표 현금과 일치합니다.</dd></div>
+<div><dt>결과</dt><dd>매출총이익률 1%p는 FY2027E 순이익을 약 <strong>43억 달러</strong> 움직여, 매출 성장률 1%p보다 영향이 3배 이상 큽니다. 자사주 매입은 EPS 성장률을 매년 약 <strong>1.7–1.8%p</strong> 높입니다.</dd></div>
+</dl>
+<figure class="project-visual">
+<a href="projects/apple-three-statement-model.html" aria-label="Apple 3대 재무제표 모델 보기"><img src="../assets/fs/revenue-forecast.png" width="1440" height="768" alt="Apple 매출과 순이익: FY2024–FY2026 실적과 FY2031까지의 추정. 매출 4,790억 달러, 순이익 1,320억 달러에서 각각 6,470억 달러, 1,760억 달러로 증가" loading="lazy"></a>
+<figcaption>기본 시나리오 추정: FY2031까지 매출은 4,790억 달러에서 6,470억 달러로, 순이익은 1,320억 달러에서 1,760억 달러로 증가합니다.</figcaption>
+<div class="visual-links"><a href="projects/apple-three-statement-model.html"><strong>모델 전체 보기 →</strong></a><a href="../assets/docs/apple-three-statement-model.xlsx">Excel 모델 ↓</a></div>
+</figure>
+<p class="sample-note">개인 프로젝트 · 2026 · 추정치는 회사 가이던스가 아닌, 직접 세운 가정에 따른 기본 시나리오입니다.</p>
+</article>
+<article class="entry project-case">
+<div class="case-label">02 · 공공 데이터 분석 · Python / Tableau</div>
 <h3>프로모션은 언제 효과가 크고, 경쟁점 출점은 매출을 얼마나 줄일까?</h3>
 <p class="case-summary">독일 드러그스토어 체인 Rossmann 1,115개 매장의 일별 매출 약 100만 건을 분석해, 같은 프로모션이 시점에 따라 효과가 어떻게 달라지는지, 인근에 경쟁점이 생기면 매출이 얼마나 줄어드는지 측정했습니다.</p>
 <dl class="case-overview">
@@ -72,7 +89,7 @@ section{grid-template-columns:160px minmax(0,1fr)}
 <p class="sample-note">개인 프로젝트 · 2026 · 할인·프로모션 비용 데이터가 없어, 효과는 이익이 아닌 매출 기준입니다.</p>
 </article>
 <article class="entry project-case">
-<div class="case-label">02 · 데이터 정제 · SQL (SQLite)</div>
+<div class="case-label">03 · 데이터 정제 · SQL (SQLite)</div>
 <h3>분석 전, 데이터 오류 1,337건 정제</h3>
 <p class="case-summary">더마 화장품 브랜드의 상품 마스터와 주문 데이터를 SQL로 점검·정제한 뒤, 채널별 전년 대비 성장률과 브랜드 라인·SKU별 매출총이익률을 분석했습니다.</p>
 <dl class="case-overview">

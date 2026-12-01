@@ -55,7 +55,24 @@ section{grid-template-columns:160px minmax(0,1fr)}
 <h2 id="projects">Projects</h2>
 <div>
 <article class="entry project-case">
-<div class="case-label">01 · Public data analysis · Python / Tableau</div>
+<div class="case-label">01 · Financial modeling · Excel</div>
+<h3>Apple three-statement model, forecast to FY2031</h3>
+<p class="case-summary">I linked Apple's income statement, balance sheet and cash flow statement for FY2024–FY2026, then forecast all three to FY2031 with supporting schedules and sensitivity tables.</p>
+<dl class="case-overview">
+<div><dt>Data</dt><dd>Apple's reported annual financial statements, FY2024–FY2026 ($ millions)</dd></div>
+<div><dt>Tools</dt><dd>Excel · linked formulas, roll-forward schedules (PP&amp;E, intangibles, debt, shares), sensitivity tables</dd></div>
+<div><dt>Checks</dt><dd>The balance sheet balances in <strong>all 8 years</strong>, actual and forecast, and ending cash on the cash flow statement ties to the balance sheet in every actual year.</dd></div>
+<div><dt>Findings</dt><dd>1%p of gross margin moves FY2027E net income by about <strong>$4.3B</strong>, over 3x the effect of 1%p of revenue growth. Buybacks add about <strong>1.7–1.8%p</strong> a year to EPS growth.</dd></div>
+</dl>
+<figure class="project-visual">
+<a href="projects/apple-three-statement-model.html" aria-label="Read the Apple three-statement model"><img src="assets/fs/revenue-forecast.png" width="1440" height="768" alt="Apple net sales and net income: actual FY2024–FY2026 and forecast to FY2031, rising from $479B and $132B to $647B and $176B." loading="lazy"></a>
+<figcaption>Base-case forecast: net sales grow from $479B to $647B and net income from $132B to $176B by FY2031.</figcaption>
+<div class="visual-links"><a href="projects/apple-three-statement-model.html"><strong>Read the full model →</strong></a><a href="assets/docs/apple-three-statement-model.xlsx">Excel model ↓</a></div>
+</figure>
+<p class="sample-note">Personal project · 2026 · The forecast is a base case built from my own assumptions, not company guidance.</p>
+</article>
+<article class="entry project-case">
+<div class="case-label">02 · Public data analysis · Python / Tableau</div>
 <h3>When do promotions work, and how much do competitors hurt?</h3>
 <p class="case-summary">Using about 1.0M daily sales records from 1,115 Rossmann drugstores in Germany, I measured how the same promotion performs at different times and how much sales fall when a competitor opens nearby.</p>
 <dl class="case-overview">
@@ -72,7 +89,7 @@ section{grid-template-columns:160px minmax(0,1fr)}
 <p class="sample-note">Personal project · 2026 · No discount or promotion-cost data, so effects are on sales, not profit.</p>
 </article>
 <article class="entry project-case">
-<div class="case-label">02 · Data cleansing · SQL (SQLite)</div>
+<div class="case-label">03 · Data cleansing · SQL (SQLite)</div>
 <h3>Cleansing 1,337 data errors before analysis</h3>
 <p class="case-summary">I checked and cleansed the product master and order data of a derma-cosmetics brand with SQL, then analyzed year-over-year growth by channel and gross margin by brand line and SKU.</p>
 <dl class="case-overview">
