@@ -55,24 +55,41 @@ section{grid-template-columns:160px minmax(0,1fr)}
 <h2 id="projects">프로젝트</h2>
 <div>
 <article class="entry project-case">
-<div class="case-label">01 · 회계 · 재무제표 &amp; 기업가치 평가 · Excel</div>
-<h3>Apple의 주가 347달러는 현금흐름으로 설명되는가?</h3>
-<p class="case-summary">Apple의 SEC 10-K 공시를 바탕으로 손익계산서, 재무상태표, 현금흐름표가 모두 연결된 5개년(FY2027–31) 모델을 만들고, DCF로 기업가치를 평가했습니다.</p>
+<div class="case-label">01 · 회계 · 재무제표 · Excel</div>
+<h3>Apple 3대 재무제표 연결 모델 및 FY2031 추정</h3>
+<p class="case-summary">Apple의 SEC 10-K 공시로 FY2024–26 손익계산서, 재무상태표, 현금흐름표를 작성하고, 각 숫자가 세 재무제표에 모두 이어지도록 연결한 뒤 보조 스케줄과 함께 FY2031까지 추정했습니다.</p>
 <dl class="case-overview">
-<div><dt>데이터</dt><dd>Apple Form 10-K FY2026·FY2025 (SEC EDGAR) · FY2024–26 실적, 주석의 차입금 만기와 무형자산 상각 일정 · 2026년 12월 기준 주가, 미국 국채 수익률, 베타</dd></div>
-<div><dt>도구</dt><dd>Excel (재무제표 연결, 롤포워드 스케줄, 민감도 분석, DCF) · Claude in Excel을 가이드로 활용하되 모든 수식을 직접 검증했고, 모든 추정 연도에서 재무상태표 차이가 0</dd></div>
-<div><dt>결과</dt><dd>DCF 결과 주당 가치는 <strong>149달러</strong>로 주가 347달러보다 57% 낮습니다. WACC 8–12%, 영구성장률 2–4% 범위에서 가치는 110–242달러로 <strong>한 번도 주가에 미치지 않아</strong>, 격차는 할인율이 아니라 현금흐름 추정에서 나옵니다. 자사주 매입으로 주식 수가 매년 약 1.6% 줄어 EPS가 순이익보다 빠르게 성장합니다(9.01달러 → 13.02달러, <strong>매년 약 1.7%p</strong> 추가 성장).</dd></div>
-<div><dt>판단</dt><dd>EBITDA 22배 출구 멀티플로는 253달러가 나오지만, 역산하면 <strong>영구 성장률 6.5%</strong>를 가정하는 셈으로 장기 GDP 성장률의 약 2배입니다. 그래서 영구성장률 3% 기준 가치를 기준점으로 두고 멀티플은 교차 검증에만 썼습니다. 또 감가상각과 무형자산 상각을 하나의 비율로 묶었을 때 유형자산이 5년 만에 절반으로 줄어, 둘을 분리했습니다.</dd></div>
+<div><dt>데이터</dt><dd>Apple Form 10-K FY2026·FY2025 (SEC EDGAR) · FY2024–26 실적, 주석의 차입금 만기와 무형자산 상각 일정</dd></div>
+<div><dt>도구</dt><dd>Excel (재무제표 연결, 유형자산·무형자산·차입금·주식 수 롤포워드 스케줄, 민감도 분석) · Claude in Excel을 가이드로 활용하되 모든 수식을 직접 검증</dd></div>
+<div><dt>결과</dt><dd>실적·추정 <strong>8개 연도 모두</strong> 재무상태표 차이가 0입니다. 매출총이익률 1%p는 FY2027E 순이익을 약 <strong>43억 달러</strong> 움직여, 매출 성장률 1%p보다 영향이 3배 이상 큽니다. 자사주 매입으로 주식 수가 매년 약 1.6% 줄어, EPS가 순이익보다 <strong>매년 약 1.7%p</strong> 빠르게 성장합니다(9.01달러 → 13.02달러).</dd></div>
+<div><dt>판단</dt><dd>감가상각과 무형자산 상각을 하나의 비율로 묶었더니 유형자산이 5년 만에 절반으로 줄어, 둘을 분리했습니다. 유형자산은 매출 대비 1.8%로 감가상각하고, 무형자산은 10-K 일정대로 상각합니다.</dd></div>
 </dl>
 <figure class="project-visual">
-<a href="projects/apple-three-statement-model.html" aria-label="Apple 모델 보기"><img src="../assets/fs/dcf-sensitivity.png" width="1184" height="768" alt="DCF 민감도 표: WACC와 영구성장률별 주당 가치, 모두 주가 347달러보다 낮음" loading="lazy"></a>
-<figcaption>WACC(행)와 영구성장률(열)에 따른 주당 가치. 가운데가 기본 시나리오 149달러이며, 모든 칸이 주가 347달러보다 낮습니다.</figcaption>
+<a href="projects/apple-three-statement-model.html" aria-label="Apple 3대 재무제표 모델 보기"><img src="../assets/fs/revenue-forecast.png" width="1440" height="768" alt="Apple 매출과 순이익: FY2024–FY2026 실적과 FY2031까지의 추정. 매출 4,790억 달러, 순이익 1,320억 달러에서 각각 6,470억 달러, 1,760억 달러로 증가" loading="lazy"></a>
+<figcaption>기본 시나리오 추정: FY2031까지 매출은 4,790억 달러에서 6,470억 달러로, 순이익은 1,320억 달러에서 1,760억 달러로 증가합니다.</figcaption>
 <div class="visual-links"><a href="projects/apple-three-statement-model.html"><strong>모델 보기 →</strong></a><a href="../assets/docs/apple-three-statement-model.xlsx">Excel 모델 ↓</a></div>
+</figure>
+<p class="sample-note">개인 프로젝트 · 2026 · 추정치는 회사 가이던스가 아닌, 직접 세운 가정에 따른 기본 시나리오입니다.</p>
+</article>
+<article class="entry project-case">
+<div class="case-label">02 · 기업가치 평가 · DCF · Excel</div>
+<h3>Apple의 주가 347달러는 현금흐름으로 설명되는가?</h3>
+<p class="case-summary">3대 재무제표 모델(프로젝트 01)의 잉여현금흐름으로 Apple을 현금흐름할인법(DCF)으로 평가하고, 할인율·영구성장률·출구 멀티플에 따라 결과가 얼마나 달라지는지 검증했습니다.</p>
+<dl class="case-overview">
+<div><dt>데이터</dt><dd>프로젝트 01 모델의 추정 잉여현금흐름 · 2026년 12월 기준 주가, 미국 국채 수익률, 베타</dd></div>
+<div><dt>도구</dt><dd>Excel (CAPM 기반 WACC, DCF, 민감도 분석, 출구 멀티플 교차 검증) · Claude in Excel을 가이드로 활용하되 모든 수식을 직접 검증</dd></div>
+<div><dt>결과</dt><dd>DCF 결과 주당 가치는 <strong>149달러</strong>로 주가 347달러보다 57% 낮습니다. WACC 8–12%, 영구성장률 2–4% 범위에서 가치는 110–242달러로 <strong>한 번도 주가에 미치지 않아</strong>, 격차는 할인율이 아니라 현금흐름 추정에서 나옵니다.</dd></div>
+<div><dt>판단</dt><dd>EBITDA 22배 출구 멀티플로는 253달러가 나오지만, 역산하면 <strong>영구 성장률 6.5%</strong>를 가정하는 셈으로 장기 GDP 성장률의 약 2배입니다. 그래서 영구성장률 3% 기준 가치를 기준점으로 두고 멀티플은 교차 검증에만 썼습니다.</dd></div>
+</dl>
+<figure class="project-visual">
+<a href="projects/apple-dcf-valuation.html" aria-label="Apple DCF 가치평가 보기"><img src="../assets/fs/dcf-sensitivity.png" width="1184" height="768" alt="DCF 민감도 표: WACC와 영구성장률별 주당 가치, 모두 주가 347달러보다 낮음" loading="lazy"></a>
+<figcaption>WACC(행)와 영구성장률(열)에 따른 주당 가치. 가운데가 기본 시나리오 149달러이며, 모든 칸이 주가 347달러보다 낮습니다.</figcaption>
+<div class="visual-links"><a href="projects/apple-dcf-valuation.html"><strong>가치평가 보기 →</strong></a><a href="../assets/docs/apple-three-statement-model.xlsx">Excel 모델 ↓</a></div>
 </figure>
 <p class="sample-note">개인 프로젝트 · 2026 · 주가, 국채 수익률, 베타는 2026년 12월 3일 기준 비공식 출처입니다. 추정치는 예시용 가정이며 투자 조언이 아닙니다.</p>
 </article>
 <article class="entry project-case">
-<div class="case-label">02 · 공공 데이터 분석 · Python / Tableau</div>
+<div class="case-label">03 · 공공 데이터 분석 · Python / Tableau</div>
 <h3>프로모션은 언제 효과가 크고, 경쟁점 출점은 매출을 얼마나 줄일까?</h3>
 <p class="case-summary">독일 드러그스토어 체인 Rossmann 1,115개 매장의 일별 매출 약 100만 건을 분석해, 같은 프로모션이 시점에 따라 효과가 어떻게 달라지는지, 인근에 경쟁점이 생기면 매출이 얼마나 줄어드는지 측정했습니다.</p>
 <dl class="case-overview">
@@ -89,7 +106,7 @@ section{grid-template-columns:160px minmax(0,1fr)}
 <p class="sample-note">개인 프로젝트 · 2026 · 할인·프로모션 비용 데이터가 없어, 효과는 이익이 아닌 매출 기준입니다.</p>
 </article>
 <article class="entry project-case">
-<div class="case-label">03 · 데이터 정제 · SQL (SQLite)</div>
+<div class="case-label">04 · 데이터 정제 · SQL (SQLite)</div>
 <h3>분석 전, 데이터 오류 1,337건 정제</h3>
 <p class="case-summary">더마 화장품 브랜드의 상품 마스터와 주문 데이터를 SQL로 점검·정제한 뒤, 채널별 전년 대비 성장률과 브랜드 라인·SKU별 매출총이익률을 분석했습니다.</p>
 <dl class="case-overview">
