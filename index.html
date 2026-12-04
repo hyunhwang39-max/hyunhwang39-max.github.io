@@ -8,7 +8,7 @@
 .case-summary{font-size:13px;color:#454545;margin-top:10px;word-break:keep-all}
 .sample-note{font-size:11px;color:var(--muted);margin:10px 0}
 .case-overview{margin:20px 0;display:grid;gap:13px}
-.case-overview>div{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px}
+.case-overview>div{display:grid;grid-template-columns:76px minmax(0,1fr);gap:12px}
 .case-overview dt{font-size:12px;font-weight:600}
 .case-overview dd{margin:0;font-size:13px;color:#454545}
 .case-overview strong{font-weight:600;color:var(--text)}
@@ -55,21 +55,21 @@ section{grid-template-columns:160px minmax(0,1fr)}
 <h2 id="projects">Projects</h2>
 <div>
 <article class="entry project-case">
-<div class="case-label">01 · Accounting · Financial Statements · Excel</div>
-<h3>Apple three-statement model, forecast to FY2031</h3>
-<p class="case-summary">I linked Apple's income statement, balance sheet and cash flow statement for FY2024–FY2026, then forecast all three to FY2031 with supporting schedules and sensitivity tables.</p>
+<div class="case-label">01 · Accounting · Financial statements &amp; valuation · Excel</div>
+<h3>Is Apple's $347 share price supported by its cash flows?</h3>
+<p class="case-summary">From Apple's SEC 10-K filings, I built a fully linked five-year model (FY2027–31) of the income statement, balance sheet and cash flow, then valued the company with a DCF.</p>
 <dl class="case-overview">
-<div><dt>Data</dt><dd>Apple's reported annual financial statements, FY2024–FY2026 ($ millions)</dd></div>
-<div><dt>Tools</dt><dd>Excel · linked formulas, roll-forward schedules (PP&amp;E, intangibles, debt, shares), sensitivity tables</dd></div>
-<div><dt>Checks</dt><dd>The balance sheet balances in <strong>all 8 years</strong>, actual and forecast, and ending cash on the cash flow statement ties to the balance sheet in every actual year.</dd></div>
-<div><dt>Findings</dt><dd>1%p of gross margin moves FY2027E net income by about <strong>$4.3B</strong>, over 3x the effect of 1%p of revenue growth. Buybacks add about <strong>1.7–1.8%p</strong> a year to EPS growth.</dd></div>
+<div><dt>Data</dt><dd>Apple Form 10-K FY2026 and FY2025 (SEC EDGAR) · FY2024–26 actuals, plus debt maturities and intangibles amortization from the notes · share price, Treasury yield and beta as of Dec 2026</dd></div>
+<div><dt>Tools</dt><dd>Excel (linked statements, roll-forward schedules, sensitivity tables, DCF) · Claude in Excel as a guide; every formula checked, and the balance sheet balances to 0 in every forecast year</dd></div>
+<div><dt>Findings</dt><dd>The DCF gives <strong>$149 per share</strong>, 57% below the $347 price. Across WACC of 8–12% and terminal growth of 2–4%, the value ranges from $110 to $242 and <strong>never reaches the market price</strong>, so the gap comes from the cash flow forecast, not the discount rate. In the forecast, buybacks cut the share count about 1.6% a year, so EPS grows faster than net income ($9.01 → $13.02, <strong>about 1.7 points a year</strong> of extra growth).</dd></div>
+<div><dt>Judgment</dt><dd>A 22x EBITDA exit multiple gives $253, but working backwards it implies <strong>6.5% growth forever</strong>, about double long-run GDP. I kept the 3% perpetuity value as the anchor and used the multiple only as a cross-check. Earlier, I split depreciation from amortization when one combined rate made PP&amp;E fall by half over five years.</dd></div>
 </dl>
 <figure class="project-visual">
-<a href="projects/apple-three-statement-model.html" aria-label="Read the Apple three-statement model"><img src="assets/fs/revenue-forecast.png" width="1440" height="768" alt="Apple net sales and net income: actual FY2024–FY2026 and forecast to FY2031, rising from $479B and $132B to $647B and $176B." loading="lazy"></a>
-<figcaption>Base-case forecast: net sales grow from $479B to $647B and net income from $132B to $176B by FY2031.</figcaption>
-<div class="visual-links"><a href="projects/apple-three-statement-model.html"><strong>Read the full model →</strong></a><a href="assets/docs/apple-three-statement-model.xlsx">Excel model ↓</a></div>
+<a href="projects/apple-three-statement-model.html" aria-label="See the Apple model"><img src="assets/fs/dcf-sensitivity.png" width="1184" height="768" alt="DCF sensitivity table: value per share by WACC and terminal growth, all below the $347 share price" loading="lazy"></a>
+<figcaption>Value per share across WACC (rows) and terminal growth (columns). Base case $149 in the center; every cell is below the $347 market price.</figcaption>
+<div class="visual-links"><a href="projects/apple-three-statement-model.html"><strong>See the model →</strong></a><a href="assets/docs/apple-three-statement-model.xlsx">Excel model ↓</a></div>
 </figure>
-<p class="sample-note">Personal project · 2026 · The forecast is a base case built from my own assumptions, not company guidance.</p>
+<p class="sample-note">Personal project · 2026 · Share price, Treasury yield and beta are from unofficial sources as of Dec 3, 2026. Forecasts are illustrative assumptions, not investment advice.</p>
 </article>
 <article class="entry project-case">
 <div class="case-label">02 · Public data analysis · Python / Tableau</div>
